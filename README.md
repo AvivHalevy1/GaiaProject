@@ -2,7 +2,7 @@
 
 This is the user interface for the Gaia Project calculator, built with **React** and **TypeScript/JavaScript**. It communicates with the .NET backend API to perform calculations and display historical data.
 
-🔗 **Backend Repository:** [Link-To-Your-Backend-Repo]
+🔗 **Backend Repository:** https://github.com/AvivHalevy1/GaiaProject-Backend
 
 ## ✨ Key Features
 * **Dynamic UI:** Automatically fetches the list of available calculation operations from the backend API and populates the dropdown.
